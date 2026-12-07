@@ -362,3 +362,34 @@ tbody tr:hover { background: var(--color-surface); }
   .split { grid-template-columns: 1fr 1fr; align-items: start; }
   .contact-visual { min-height: 100%; }
 }
+
+/* Registro */
+.auth-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+.auth-card { max-width: 28rem; width: 100%; margin-inline: auto; }
+
+@media (min-width: 48rem) {
+  .auth-grid { grid-template-columns: 1fr 1fr; }
+}
+
+
+/*  Modo oscuro y accesibilidad */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-primary: #e9a9bd;
+  --color-surface: #2d2428;
+  --color-bg: #1c171a;
+  --color-text: #f5eaee;
+  --color-text-soft: #c9b3bb;
+  --color-accent: #f08fae;
+  --color-on-primary: #2b2326;
+  --color-border: #4a3a41;
+  --color-error: #ff8a7a;
+  --color-ok: #7bd69f;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+/* Respeta a quien tiene desactivadas las animaciones en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
