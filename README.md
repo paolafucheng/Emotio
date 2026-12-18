@@ -1,6 +1,9 @@
 # Emotio
 Bienvenido/a a Emotio, una aplicación para registrar emociones y realizar otras actividades para trabajar la inteligencia emocional. Es un proyecto dentro de la asignatura de Lenguajes de Marca y Sistemas de Gestión de la Información, para el Grado Superior de Desarrollo de Aplicaciones Web (DAW) en La Salle FP Online.
 
+<img width="240" height="240" alt="bubble" src="https://github.com/user-attachments/assets/236ddad4-16e9-4783-b957-05ee2b2aa92c" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/aef6dd04-da25-4fce-9fbc-63bd1658ca17" />
+
 ## Tarea 1: Planificación, arquitectura y documentación
 Aquí se definirá el concepto de la aplicación rellenando la siguiente tabla técnica de planificación:
 
@@ -11,10 +14,8 @@ Aquí se definirá el concepto de la aplicación rellenando la siguiente tabla t
 | Tarjet       | Abierto a todas las personas que quieran trabajar en sí mismas y autoconocerse.|
 | Alcance       | Nacional o hispanohablante, se realizará en español solamente.|
 | Nombre del sitio      | Emotio |
-| Logo del sitio       | <img width="240" height="240" alt="bubble" src="https://github.com/user-attachments/assets/236ddad4-16e9-4783-b957-05ee2b2aa92c" />
- |
-| Paleta de colores      | <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/aef6dd04-da25-4fce-9fbc-63bd1658ca17" />
- |
+| Logo del sitio       | Burbujas |
+| Paleta de colores      | Primario: #f6ccd7 , los demás se pueden observar en la imagen de arriba |
 | Nombre y URL API externa      | [https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json](https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json) |
 | Tipografía títulos       | "Quicksand", "Segoe UI", sans-serif (h1: 2rem - 32px , h2: 1.5rem - 24px , h3: 1.125rem - 18px |
 | Tipografía secundaria      | "Nunito", "Segoe UI", sans-serif (body: 1rem - 16px) |
@@ -26,6 +27,7 @@ Además, he de destacar que se ha trabajado con un control de versiones de Git y
 ### Estructura del proyecto
 El proyecto está organizado en diferentes carpetas para facilitar la distribución y el mantenimiento de los archivos.
 
+```text
 /
 ├── index.html
 ├── diario.html
@@ -44,6 +46,7 @@ El proyecto está organizado en diferentes carpetas para facilitar la distribuci
 │   └── formularios.js
 │
 └── assets/
+```
 
 **Descripción de los archivos**
 - **HTML:** contiene las diferentes páginas de la aplicación.
@@ -84,8 +87,10 @@ El proyecto está organizado en diferentes carpetas para facilitar la distribuci
 <img width="1440" height="900" alt="Screenshot 2026-12-18 at 23 26 16" src="https://github.com/user-attachments/assets/fce9903a-70a7-4a86-85db-f7e9bc4206a7" />
 
 ## Declaración Transparente de IA
-Utilicé la IA para ayudarme en el código de styles.css, ya que se me dificulta entender la parte responsive. Además, Claude fue quién me dio la API, la cual es [https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json](https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json) y al principio me dio una errónea que era: sp de spain en vez de es de españa.
+Utilicé la IA para ayudarme en el código de styles.css, ya que se me dificulta entender la parte responsive. Además, Claude fue quién me dio la API, la cual es [https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json](https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json) y al principio me dio una errónea que era: sp de Spain en vez de es de España.
 
 ## Bibliografía
 - [https://psicologiaymente.com/psicologia/juegos-inteligencia-emocional-adultos](https://psicologiaymente.com/psicologia/juegos-inteligencia-emocional-adultos)
 - [https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json](https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json)
+
+Hecho por: Paola Fucheng
