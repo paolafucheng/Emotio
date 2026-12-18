@@ -1,4 +1,4 @@
-/* EMOTIO · js/main.js */
+/* EMOTIO - js/main.js */
 
 /* Claves de localStorage (todas en un sitio) */
 const CLAVE_TEMA = 'emotio_tema';          // 'light' o 'dark'

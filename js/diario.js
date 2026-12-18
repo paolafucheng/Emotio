@@ -1,4 +1,4 @@
-/* EMOTIO · js/diario.js */
+/* EMOTIO - js/diario.js */
 
 
 /* Datos */

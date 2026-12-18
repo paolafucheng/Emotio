@@ -1,4 +1,4 @@
-
+/* Emotio - css/styles.css */
 /* Variables */
 :root {
   /* Colores */
@@ -42,7 +42,7 @@
   margin: 0;
   padding: 0;
 }
-img { display: block; max-width: 100%; height: auto; }
+img { display: block; max-width: 100%; height: auto; border-radius: var(--radius); }
 ul { list-style: none; }
 a { color: inherit; }
 button, input, select, textarea { font: inherit; color: inherit; }
@@ -95,6 +95,7 @@ main section + section { margin-top: var(--space-4); }
 
 .logo {
   display: flex;
+  color: var(--color-text);
   align-items: center;
   gap: var(--space-1);
   margin-right: auto;
@@ -104,6 +105,7 @@ main section + section { margin-top: var(--space-4); }
   font-weight: 700;
   text-decoration: none;
 }
+.logo img, .social img { border-radius: 0; }   /* el logo y los iconos no se redondean */
 .logo img { width: 3rem; height: 3rem; }
 
 .header-actions { display: flex; align-items: center; gap: var(--space-1); }
@@ -127,7 +129,7 @@ main section + section { margin-top: var(--space-4); }
 }
 /* Hover rosa + sección activa en rosa fijo y subrayada */
 .nav a:hover,
-.nav a[aria-current="page"] { background: var(--color-primary); }
+.nav a[aria-current="page"] { background: var(--color-primary); color: var(--color-on-primary); }
 .nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--color-accent); }
 
 .icon-btn {
@@ -145,7 +147,7 @@ main section + section { margin-top: var(--space-4); }
   transition: background var(--transition);
 }
 .icon-btn:hover,
-.icon-btn[aria-current="page"] { background: var(--color-primary); }
+.icon-btn[aria-current="page"] { background: var(--color-primary); color: var(--color-on-primary); }
 
 /* Escritorio: menú en fila y sin botón hamburguesa */
 @media (min-width: 48rem) {
@@ -175,7 +177,7 @@ main section + section { margin-top: var(--space-4); }
 .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); filter: brightness(0.96); }
 .btn:active { transform: translateY(0); }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
-.btn-secondary { background: var(--color-surface); border: 1px solid var(--color-border); }
+.btn-secondary { background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); }
 
 .card {
   padding: var(--space-3);
@@ -200,14 +202,14 @@ main section + section { margin-top: var(--space-4); }
 .social a {
   display: inline-flex;
   align-items: center;
-  min-height: var(--tap);
-  padding: 0 var(--space-2);
+  justify-content: center;
+  width: var(--tap);
+  height: var(--tap);
   border-radius: var(--radius);
-  font-weight: 700;
-  text-decoration: none;
   transition: background var(--transition);
 }
 .social a:hover { background: var(--color-primary); }
+.social img { width: 2rem; height: 2rem; }
 
 /*7. Inicio */
 .hero {
@@ -332,8 +334,9 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.4); }
 .wheel { max-width: 24rem; margin-inline: auto; text-align: center; }
 .wheel img { margin: var(--space-2) auto 0; }
 
-.tools-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-2); }
-.tool-card { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+.tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: var(--space-2); }
+.tool-card { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: var(--space-2); }
+.card-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); }
 
 .table-wrap { overflow-x: auto; }   /* en móvil la tabla se desplaza dentro de su caja */
 table { width: 100%; border-collapse: collapse; }
@@ -343,33 +346,17 @@ thead th { background: var(--color-primary); color: var(--color-on-primary); }
 tbody tr { transition: background var(--transition); }
 tbody tr:hover { background: var(--color-surface); }
 
-@media (min-width: 40rem) { .tools-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 64rem) { .tools-grid { grid-template-columns: repeat(4, 1fr); } }
-
 /* Contáctanos */
 .split { display: grid; grid-template-columns: 1fr; gap: var(--space-3); }
-.contact-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 10rem;
-  font-size: 6rem;
-  background: var(--color-surface);
-  border-radius: var(--radius);
-}
+.split img { justify-self: center; width: 100%; max-width: 24rem; }
 
 @media (min-width: 48rem) {
-  .split { grid-template-columns: 1fr 1fr; align-items: start; }
-  .contact-visual { min-height: 100%; }
+  .split { grid-template-columns: 1fr 1fr; align-items: center; }
 }
 
 /* Registro */
-.auth-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
 .auth-card { max-width: 28rem; width: 100%; margin-inline: auto; }
-
-@media (min-width: 48rem) {
-  .auth-grid { grid-template-columns: 1fr 1fr; }
-}
+.auth-card > p { margin-bottom: var(--space-2); }
 
 
 /*  Modo oscuro y accesibilidad */
@@ -389,7 +376,25 @@ tbody tr:hover { background: var(--color-surface); }
   --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.6);
 }
 
+/* Logo e iconos en modo oscuro: una imagen SVG no hereda "color", así que se pasa a blanco con un filtro */
+:root[data-theme="dark"] .logo img,
+:root[data-theme="dark"] .social img { filter: brightness(0) invert(1); }
+:root[data-theme="dark"] .social a:hover img { filter: brightness(0); }   /* sobre el rosa claro, icono oscuro */
+
 /* Respeta a quien tiene desactivadas las animaciones en su sistema */
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+
+/* Desplegable "Ver más" de las tarjetas del diario */
+.entry-card details { margin-top: var(--space-1); }
+.entry-card summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap);
+  font-weight: 700;
+  cursor: pointer;
+}
+.entry-card summary:hover { color: var(--color-accent); }
+.entry-card details p { margin-top: var(--space-1); white-space: pre-line; }

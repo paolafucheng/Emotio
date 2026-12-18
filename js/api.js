@@ -1,6 +1,7 @@
-/* EMOTIO · js/api.js */
+/* EMOTIO - js/api.js */
 
-const URL_FRASES = 'https://cdn.jsdelivr.net/gh/gomezmig03/MotivationalAPI/sp.json';
+// El código de idioma del español es "es" (con "sp" da error 404).
+const URL_FRASES = 'https://cdn.jsdelivr.net/gh/GomezMig03/MotivationalAPI/es.json';
 
 /* Mostrar la frase en el popup */
 async function mostrarFrasePopup() {

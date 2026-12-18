@@ -1,4 +1,4 @@
-/* EMOTIO · js/formularios.js */
+/* EMOTIO - js/formularios.js*/
 
 
 /* Mensajes de feedback */

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+<!-- © Paola Fucheng · Emotio -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,6 +14,8 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/diario.js" defer></script>
 </head>
 <body>
 
@@ -75,7 +78,7 @@
       <h2 id="registros-titulo">Tus registros</h2>
 
       <ul id="entry-list" class="entry-grid">
-        <!-- Ejemplo Temporal -->
+        <!-- EJEMPLO TEMPORAL -->
         <li class="entry-card">
           <span class="entry-emoji" aria-hidden="true">😊</span>
           <h3>Un buen día</h3>
@@ -87,7 +90,7 @@
     </section>
   </main>
 
-  <!-- Formulario Nuevo Registro -->
+  <!-- FORMULARIO DE NUEVO REGISTRO -->
   <dialog id="entry-dialog" aria-labelledby="dialog-titulo">
     <form id="entry-form" class="form">
       <h2 id="dialog-titulo">Nuevo registro</h2>
@@ -134,17 +137,25 @@
     </form>
   </dialog>
 
-  <!-- Pop up Motivaciona -->
+  <!-- POPUP MOTIVACIONAL -->
   <div id="quote-popup" class="popup" role="status" hidden>
     <p id="quote-text">Cargando frase…</p>
     <button id="quote-close" class="btn btn-secondary" type="button">Cerrar</button>
   </div>
 
   <footer class="site-footer">
-    <p>Hecho por Paola Fucheng<br>Todos los derechos reservados</p>
+    <p>&copy; Hecho por Paola Fucheng<br>Todos los derechos reservados</p>
     <ul class="social">
-      <li><a href="https://github.com/paolafucheng" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/paolafucheng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li>
+        <a href="https://github.com/paolafucheng" target="_blank" rel="noopener noreferrer" title="GitHub de Paola Fucheng (se abre en una pestaña nueva)">
+          <img src="assets/github.svg" alt="GitHub" width="32" height="32">
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/paolafucheng/" target="_blank" rel="noopener noreferrer" title="LinkedIn de Paola Fucheng (se abre en una pestaña nueva)">
+          <img src="assets/linkedin.svg" alt="LinkedIn" width="32" height="32">
+        </a>
+      </li>
     </ul>
   </footer>
 
